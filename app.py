@@ -106,4 +106,4 @@ with gr.Blocks(title="MiniGPT-14M story teller") as demo:
 demo.queue(max_size=8)
 
 if __name__ == "__main__":
-    demo.launch()
+    demo.launch(server_name="0.0.0.0", server_port=int(os.environ.get("PORT", 7860)))

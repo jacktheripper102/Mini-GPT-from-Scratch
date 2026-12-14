@@ -1,2 +1,4 @@
-torch==2.14.1
-tokenizers==0.23.3
+--extra-index-url https://download.pytorch.org/whl/cpu
+gradio
+torch==2.14.1+cpu
+tokenizers
